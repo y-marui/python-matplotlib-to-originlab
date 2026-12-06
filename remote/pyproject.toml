@@ -7,7 +7,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
 dependencies = [
-    "httpx>=0.28.1,<0.29",
+    "httpx>=0.28.1,<0.30",
 ]
 
 # All OS (Windows, macOS, Linux).
