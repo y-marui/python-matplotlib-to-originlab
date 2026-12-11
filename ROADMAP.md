@@ -1,3 +1,7 @@
+---
+description: matplotlib-to-originlab モノレポの Phase 1〜5 の計画と進捗（パッケージ構成、core 改善、remote、server、PyPI 配布）と、アーキテクチャ参照図・origin_available() の判定・mode 引数・依存関係図
+---
+
 # Matplotlib to Originlab — Roadmap
 
 This document tracks planned work across the monorepo.

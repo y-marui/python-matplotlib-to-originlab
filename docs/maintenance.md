@@ -1,3 +1,7 @@
+---
+description: docs/architecture.md と docs/file-map.md をローカル LLM で更新するためのプロンプト集と、その出力を確認して保存する運用
+---
+
 # Docs Maintenance
 
 `docs/` ファイルをローカル LLM でメンテナンスするためのプロンプト集。
