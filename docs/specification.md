@@ -1,3 +1,7 @@
+---
+description: figure_data スキーマ、server の API エンドポイントと認証・IP 制限、Origin の制約、環境変数、通信プロトコルを定義する仕様書
+---
+
 # Specification
 
 ## Overview

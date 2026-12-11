@@ -1,3 +1,7 @@
+---
+description: matplotlib-to-originlab の AI 向け文脈。参照順、モノレポ構成、Origin の並列禁止などの制約、server API、figure_data スキーマ、テスト方針、禁止事項をまとめる
+---
+
 # AI_CONTEXT — matplotlib-to-originlab
 
 ## Reference Order

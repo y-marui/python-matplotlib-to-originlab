@@ -1,3 +1,7 @@
+---
+description: client・remote・server・core の主要ファイルごとの役割と主な依存先の一覧。コード変更前にファイルの位置と依存を確認するための表
+---
+
 # File Map
 
 _最終更新: 2026-05-01_

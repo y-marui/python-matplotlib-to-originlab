@@ -1,3 +1,7 @@
+---
+description: モノレポのエントリーポイント、ディレクトリの役割、client から core または remote と server を経由して Origin に至るデータフロー、主要依存、プラットフォーム制約を説明する
+---
+
 # Architecture
 
 ## Overview
